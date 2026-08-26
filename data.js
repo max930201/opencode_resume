@@ -113,6 +113,16 @@ const PORTFOLIO = {
       db: false,
       links: [{ label: "前往網頁 →", href: "https://family-sunday-dinner.netlify.app/" }],
     },
+    {
+      slug: "social-worker-service-summary",
+      title: "居服員服務摘要生成",
+      status: "個人開發完成",
+      desc: "使用AI製作出一個網頁應用程式",
+      detail: "協助居服員填寫服務日誌",
+      stack: ["HTML", "CSS", "JavaScript","Googls sheets"],
+      db: false,
+      links: [{ label: "前往網頁 →", href: "https://social-worker-service-summary.netlify.app/" }],
+    },
   ],
 
   // ── 技能 dependencies ─────────────────────────────
