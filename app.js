@@ -165,8 +165,10 @@
       var card = document.createElement("article");
       card.className = "card cert-card reveal";
       card.style.setProperty("--d", (i % 3) * 70 + "ms");
+      let images = c.images || [c.image];
+      let imgHTML = images.map(img => '<img class="cert-img" src="' + esc(img) + '" alt="' + esc(c.name) + ' 證書圖片" loading="lazy">').join('');
       card.innerHTML =
-        '<img class="cert-img" src="' + esc(c.image) + '" alt="' + esc(c.name) + " 證書圖片" + '" loading="lazy">' +
+        '<div class="cert-imgs">' + imgHTML + '</div>' +
         '<h3 class="card-title">' + esc(c.name) + "</h3>" +
         '<p class="cert-issuer">' + esc(c.issuer) + "</p>" +
         '<p class="cert-date">' + esc(c.date) + "</p>";

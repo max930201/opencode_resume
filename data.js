@@ -150,8 +150,7 @@ const PORTFOLIO = {
     { id: "cert-02", name: "經濟部產業 AI 人才培訓完訓證書", issuer: "台北市電腦公會", date: "115 年 6 月 16 日", image: "assets/images/certs/cert-02.jpg" },
     { id: "cert-03", name: "claude101 完訓證書", issuer: "Anthropic", date: "115 年 8 月 2 日", image: "assets/images/certs/cert-03.png" },
     { id: "cert-04", name: "健康產業管理完訓證書", issuer: "黃煒能管理學博士", date: "115 年 2 月 23 日 ~115年 7 月 28 日 ", image: "assets/images/certs/cert-04.png" },
-    { id: "cert-04", name: "ISO:46001水資源效率管理系統內部稽核員訓練課程完訓證書", issuer: "Sean Liu_Course Manager", date: "115 年 10 月 15 日 ~115年 10 月 16 日 ", image: "assets/images/certs/cert-05.png" },
-
+    { id: "cert-05", name: "ISO:46001水資源效率管理系統內部稽核員訓練課程完訓證書", issuer: "Sean Liu_Course Manager", date: "115 年 10 月 15 日 ~115年 10 月 16 日 ", images: ["assets/images/certs/cert-05.png", "assets/images/certs/cert-05-2.png"] },
   ],
 
   // ── 關於我（README）──────────────────────────────
